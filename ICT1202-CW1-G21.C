@@ -5,9 +5,9 @@ int main() {
     #define SHOULDER_CODE  2
     #define OFF_PEAK  3
 
-    #define RATE_PEAK  900
-    #define RATE_SHOULDER  650
-    #define RATE_OFFPEAK  400
+    const int RATE_PEAK = 900;
+    const int RATE_SHOULDER = 650;
+    const int RATE_OFFPEAK = 400;
 
     const int minUnit = 1;
     const int maxUnit = 10000;

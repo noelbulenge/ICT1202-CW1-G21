@@ -21,7 +21,7 @@ int main() {
     // Declare a pointer to hold the period name
     const char *period_name;
 
-    printf("---time-of-Use Electricity Bill---\n");
+    printf("---Time-of-Use Electricity Bill---\n");
     printf("--PREMIUM RENTALS--\n");
     printf("--GROUP 21--\n");
 

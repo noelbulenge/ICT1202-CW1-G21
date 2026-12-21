@@ -62,7 +62,7 @@ int main() {
         return 1;
     }
     // validate the units to ensure they are within the allowed range
-    if (units < 0 || units > 10000) {
+    if (units < minUnit || units > maxUnit) {
         printf("Invalid units: %d. Units must be between %d and %d\n", units, minUnit, maxUnit);
         return 1;
     }

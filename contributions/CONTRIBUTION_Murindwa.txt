@@ -1,0 +1,12 @@
+Name:               Murindwa J M
+Reg. Number         VU-BSF-2607-3869-DAY
+Role:               Coder
+What i produced:
+    - I was part of the group thta wrote the source Code
+    - I added the comments in the code 
+My main commits:
+    18db4b8 collected some word spellings
+    850869a charged some variables
+    5e27357 added comments for better explanation
+    fbb45e3 changed the way we defined the rate variable
+    cb417cf our source file

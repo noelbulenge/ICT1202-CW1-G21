@@ -1,0 +1,9 @@
+Name:               Bulenge Noel
+Reg. Number         VU-BCS-2607-3857-DAY
+Role:               Coder
+What i produced:
+    - I was part of the group that wrote the source Code
+    - I created the first file of the source code we later replaced it
+My main commits:
+e961943 Our f
+2f1cc87 Initial commit

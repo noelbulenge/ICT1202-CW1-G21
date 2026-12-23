@@ -1,10 +1,30 @@
-
 START
+
+  // ---------- 1. Set the constants (rates and limits from the test-data sheet) ----------
+  SET PEAK_CODE = 1
+  SET SHOULDER_CODE = 2
+  SET OFF_PEAK = 3
+
+  SET RATE_PEAK = 900
+  SET RATE_SHOULDER = 650
+  SET RATE_OFFPEAK = 400
+
+  SET minUnit = 1
+  SET maxUnit = 10000
+
+  // ---------- 2. Declare the variables ----------
+  DECLARE code AS INTEGER = 0
+  DECLARE units AS INTEGER = 0
+  DECLARE rate AS INTEGER = 0
+  DECLARE totalSum AS INTEGER = 0
+  DECLARE period_name AS TEXT = ""
+
+  // ---------- 3. Show the program banner ----------
   OUTPUT "---time-of-Use Electricity Bill---"
   OUTPUT "--PREMIUM RENTALS--"
   OUTPUT "--GROUP 21--"
 
-  // Input 1: period code
+  // ---------- 4. Input 1: period code ----------
   OUTPUT "Enter period code (1 = peak, 2 = shoulder, 3 = off-peak): "
   INPUT code
   IF code is not a whole number THEN
@@ -12,7 +32,7 @@ START
       END
   END IF
 
-  // Choose the rate by period code, reject any other code
+  // ---------- 5. Choose the rate by period code, reject any other code ----------
   IF code = PEAK_CODE THEN
       rate = RATE_PEAK
       period_name = "peak"
@@ -27,7 +47,7 @@ START
       END
   END IF
 
-  // Input 2: units used
+  // ---------- 6. Input 2: units used ----------
   OUTPUT "Enter the units used (KWH, ", minUnit, " to ", maxUnit, "): "
   INPUT units
   IF units is not a whole number THEN
@@ -39,14 +59,15 @@ START
       END
   END IF
 
-  // Calculate
+  // ---------- 7. Calculate the total ----------
   totalSum = units * rate
 
-  // Print the slip (labels left aligned, values right aligned)
+  // ---------- 8. Print the slip (labels left aligned, values right aligned) ----------
   OUTPUT "--------BILLING SLIP---------"
   OUTPUT "period:             ", period_name
   OUTPUT "Units used (KWH):   ", units
   OUTPUT "Rate per unit:      ", rate
   OUTPUT "Total (UGX):        ", totalSum
+
 END
 

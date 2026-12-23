@@ -1,0 +1,9 @@
+Name:               Nakasi Vanesa
+Reg. Number         VU-BIT-2607-1037-DAY
+Role:               Coder
+What i produced:
+    - I was part of the group that wrote the group pseudo-code file
+    -  I added the constants and variables in the work in the pseudo-code file
+My main commits:
+   57bc37a  added the constant and variables
+1e76ab1 our group pseudo code file

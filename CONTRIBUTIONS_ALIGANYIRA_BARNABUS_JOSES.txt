@@ -1,0 +1,11 @@
+NAME:       ALIGANYIRA BARNABUS
+REG_NUMBER: VU-BCD-2607-3307-DAY
+ROLE:       PESUDO CODE WRITER
+
+
+What I produced:
+   -The conditions for the period code
+   -The conditions for the units code 
+
+My main commits :
+   -

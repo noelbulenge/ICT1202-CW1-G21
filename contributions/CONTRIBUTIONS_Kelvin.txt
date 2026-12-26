@@ -1,0 +1,11 @@
+Name: Waibi Kelvin Rich
+Reg. Number: VU-BBC-2607-0856-DAY
+Role: Flowchart designer
+
+What I produced:
+  I was part of the team that designed the flowchart. 
+  I created the first copy of the flowchart
+
+Main Commits.
+  2181427
+  7243561

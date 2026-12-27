@@ -1,51 +1,16 @@
-START
-  OUTPUT "---time-of-Use Electricity Bill---"
-  OUTPUT "--PREMIUM RENTALS--"
-  OUTPUT "--GROUP 21--"
+Name: Nabwire Jemimah Denise
 
-  // Input 1: period code
-  OUTPUT "Enter period code (1 = peak, 2 = shoulder, 3 = off-peak): "
-  INPUT code
-  IF code is not a whole number THEN
-      OUTPUT "Invalid period code, please enter 1, 2 or 3"
-      END
-  END IF
+Reg. Number: VU-DIT-2607-2918-DAY
 
-  // Choose the rate by period code, reject any other code
-  IF code = PEAK_CODE THEN
-      rate = RATE_PEAK
-      period_name = "peak"
-  ELSE IF code = SHOULDER_CODE THEN
-      rate = RATE_SHOULDER
-      period_name = "shoulder"
-  ELSE IF code = OFF_PEAK THEN
-      rate = RATE_OFFPEAK
-      period_name = "off-peak"
-  ELSE
-      OUTPUT "Invalid period code: ", code, ". Period code must be 1, 2 or 3"
-      END
-  END IF
+Role: System Analyst and Team Contributor
 
-  // Input 2: units used
-  OUTPUT "Enter the units used (KWH, ", minUnit, " to ", maxUnit, "): "
-  INPUT units
-  IF units is not a whole number THEN
-      OUTPUT "Invalid units: Please enter a whole number."
-      END
-  END IF
-  IF units < minUnit OR units > maxUnit THEN
-      OUTPUT "Invalid units: ", units, ". Units must be between ", minUnit, " and ", maxUnit
-      END
-  END IF
+What I produced:
 
-  // Calculate
-  totalSum = units * rate
+- I participated in reviewing the generated pseudocode for the Power, Water and Solar Bills Management System.
+- I helped explain the system logic and how the pseudocode calculates bills according to the time of utility usage.
+- I contributed to helping other group members understand the input, processing and output sections of the pseudocode.
+- I participated in discussing and clarifying the billing procedures for power, water and solar services.
 
-  // Print the slip (labels left aligned, values right aligned)
-  OUTPUT "--------BILLING SLIP---------"
-  OUTPUT "period:             ", period_name
-  OUTPUT "Units used (KWH):   ", units
-  OUTPUT "Rate per unit:      ", rate
-  OUTPUT "Total (UGX):        ", totalSum
-END
+My main commits:
 
+- as the pseudo code team after we wrote the code and tested it we deciseded that one person commits it

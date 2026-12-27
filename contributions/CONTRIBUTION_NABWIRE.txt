@@ -12,5 +12,4 @@ What I produced:
 - I participated in discussing and clarifying the billing procedures for power, water and solar services.
 
 My main commits:
-
-- as the pseudo code team after we wrote the code and tested it we deciseded that one person commits it
+- as the pseudo code team after we wrote the code and tested it we deciseded that one person commits it which was Vanesa

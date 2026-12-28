@@ -1,0 +1,79 @@
+DESIGN DECISION LOG
+Project: Time-of-Use Electricity Billing System
+Organisation: Premium Rentals
+Group: 21
+
+PURPOSE
+This document records the main design decisions used when developing the
+Time-of-Use Electricity Billing System and explains why they were selected.
+
+1. Numeric period codes and named constants (#define)
+   Decision: The program uses the named constants
+       #define PEAK_CODE 1
+       #define SHOULDER_CODE 2
+       #define OFF_PEAK 3
+   The user enters 1 for Peak, 2 for Shoulder or 3 for Off-Peak.
+   Reason: The #define statements give meaningful names to the period
+   numbers. This makes the code easier to read and understand than using
+   unexplained numbers throughout the switch statement. It also reduces
+   the chance of mixing up the period codes when reading or maintaining
+   the program. These constants can be used as case labels in the switch
+   statement because their values are replaced by the preprocessor before
+   compilation.
+
+2. Use of a switch statement
+   Decision: A switch statement selects the correct electricity rate and
+   period name based on the period code.
+   Reason: There are three fixed choices. The default case also handles
+   unsupported period codes.
+
+3. Fixed electricity rates
+   Decision: The program uses these rates per kWh:
+   - Peak: UGX 900
+   - Shoulder: UGX 650
+   - Off-Peak: UGX 400
+   Reason: Each consumption period has a different rate, so the program
+   must select the correct rate before calculating the bill.
+
+4. Allowed units range
+   Decision: The program accepts whole-number electricity consumption
+   values from 1 to 10,000 kWh.
+   Reason: The range prevents values below the stated minimum and values
+   above the stated maximum from being used in the calculation.
+
+5. Input validation
+   Decision: The program checks whether the period code and units can be
+   read as integers. It also checks whether the period code is valid and
+   whether the units are within the allowed range.
+   Reason: Validation helps prevent invalid entries from being used to
+   calculate an electricity bill.
+
+6. Stop the program after invalid input
+   Decision: When an input check fails, the program displays an error
+   message and exits with return 1.
+   Reason: This provides a simple way to stop the program from continuing
+   with invalid data.
+   Limitation: The user must run the program again to make another attempt.
+
+7. Calculate the bill using units multiplied by the selected rate
+   Decision: The total bill is calculated using:
+   Total bill = Units used x Rate per unit.
+   Reason: This applies the selected period's rate to the electricity
+   consumption entered by the user.
+
+8. Display a formatted billing slip
+   Decision: After calculating the bill, the program prints a billing-slip
+   heading and displays the period, units used, rate per unit and total
+   amount in UGX. It uses formatted printf statements, for example:
+       printf("\\n--------BILLNG SLIP---------\\n");
+       printf("%-18s %12s\\n", "period:", period_name);
+       printf("%-18s %12d\\n", "Units used (KWH):", units);
+       printf("%-18s %12d\\n", "Rate per unit:", rate);
+       printf("%-18s %12d\\n", "Total (UGX):", totalSum);
+   Reason: The heading makes the bill easy to identify. The format
+   specifiers arrange the labels and values into columns: %-18s left-aligns
+   text in a field of 18 characters, while %12s and %12d right-align
+   values in a field of 12 characters. This makes the billing information
+   neat, consistent and easier for the user to read and compare.
+
+

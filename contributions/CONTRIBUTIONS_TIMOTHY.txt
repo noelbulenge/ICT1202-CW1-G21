@@ -4,4 +4,4 @@ Role:               TESTERS AND DOCUMENTORS
 What i produced:
     - I made the readme file.
 My main commits:
-    
+    7eac43b added the readme file,my contribution file and my screen shots

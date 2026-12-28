@@ -1,0 +1,7 @@
+Name:               Asasira Blessing
+Reg. Number         VU-BBC-2607-5345-DAY
+Role:               Testers and Documetors
+What i produced:
+    - I wrote the design_decision file 
+My main commits:
+    f6d9909 Add DESIGN_DECISIONS.txt

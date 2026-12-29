@@ -1,0 +1,10 @@
+Name: ARINDA SHEILLAH
+Reg. Number: VU-BBC-2607-1830-DAY
+Role: Flowchart designer
+
+What I produced:
+  I was part of the team that designed the flowchart. 
+  I re-designed the first copy of the flowchart to the final copy
+
+Main Commits.
+    9f46603 updated the flow chart file
